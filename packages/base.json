@@ -1,0 +1,29 @@
+{
+  "components": [
+    {
+      "key": "openbox",
+      "package": "openbox",
+      "description": "Lightweight and highly configurable window manager."
+    },
+    {
+      "key": "rofi",
+      "package": "rofi",
+      "description": "Application launcher, window switcher and command interface."
+    },
+    {
+      "key": "polybar",
+      "package": "polybar",
+      "description": "Customizable status bar for displaying system information and desktop controls."
+    },
+    {
+      "key": "nitrogen",
+      "package": "nitrogen",
+      "description": "Wallpaper manager for configuring and displaying desktop backgrounds."
+    },
+    {
+      "key": "thunar",
+      "package": "thunar",
+      "description": "Lightweight graphical file manager for browsing and managing files."
+    }
+  ]
+}

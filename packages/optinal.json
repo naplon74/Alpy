@@ -1,0 +1,59 @@
+{
+  "components": [
+    {
+      "key": "picom",
+      "package": "picom",
+      "description": "Compositor providing transparency, shadows and visual effects."
+    },
+    {
+      "key": "kitty",
+      "package": "kitty",
+      "description": "GPU-accelerated terminal emulator with extensive customization."
+    },
+    {
+      "key": "dunst",
+      "package": "dunst",
+      "description": "Lightweight notification daemon with customizable notifications."
+    },
+    {
+      "key": "flameshot",
+      "package": "flameshot",
+      "description": "Screenshot utility with region selection, annotations and clipboard support."
+    },
+    {
+      "key": "feh",
+      "package": "feh",
+      "description": "Lightweight image viewer and wallpaper utility."
+    },
+    {
+      "key": "lxappearance",
+      "package": "lxappearance",
+      "description": "GTK appearance configuration tool for themes, icons and fonts."
+    },
+    {
+      "key": "pavucontrol",
+      "package": "pavucontrol",
+      "description": "Graphical audio mixer for managing sound devices and volume."
+    },
+    {
+      "key": "blueman",
+      "package": "blueman",
+      "description": "Graphical Bluetooth manager and device configuration utility."
+    },
+    {
+      "key": "network-manager-gnome",
+      "package": "network-manager-gnome",
+      "description": "Provides a graphical network management applet for NetworkManager."
+    },
+    {
+      "key": "xfce4-screenshooter",
+      "package": "xfce4-screenshooter",
+      "description": "Simple screenshot utility supporting full-screen, window and region captures."
+    },
+    {
+      "key": "obconf",
+      "package": "obconf",
+      "description": "Graphical configuration utility for Openbox themes and behavior."
+    }
+  ]
+}

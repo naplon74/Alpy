@@ -1,0 +1,11 @@
+#!/bin/sh
+nitrogen --restore
+picom --backend xrender --config /dev/null &
+
+(
+    until pactl info >/dev/null 2>&1; do
+        sleep 1
+    done
+
+    polybar main &
+) &
