@@ -445,7 +445,7 @@
     </keybind>
     <keybind key="W-e">
       <action name="Execute">
-        <command>thunar</command>
+        <command>nemo</command>
       </action>
     </keybind>
     <keybind key="W-h">
